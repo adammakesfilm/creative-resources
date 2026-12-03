@@ -91,6 +91,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [MyPaint](https://mypaint.app/) is a free and open-source painting program that works well with graphics tablets.
 
 ### 🎧 Audio[^](#table)
+- [AudioSmith](https://actnow.dev/audiosmith) is a free and open-source (AGPL-3.0) local-first macOS studio for text-to-speech, voice design, voice cloning, multi-speaker audiobooks, video dubbing, and transcription on Apple Silicon.
 -  [LMMS](https://lmms.io/) is a free and open source DAW available for Linux, Windows, and macOS. It provides all the features you would expect in standard DAW software.
 - [Cakewalk](https://www.bandlab.com/products/cakewalk?lang=en) by BandLab, is a professional tool to compose, record, edit, mix, master, and share songs all effortlessly and for free.
 - [Audacity](https://www.audacityteam.org/) is an easy-to-use, multi-track audio editor and recorder for Windows, macOS, GNU/Linux, and other operating systems.
