@@ -76,6 +76,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 
 ### 📝 Documents [^](#table)
 - [I❤PDF](https://www.ilovepdf.com/) gives a variety of PDF tools all in one place. All are 100% FREE and easy to use! Merge, split, compress, convert, rotate, unlock, and watermark PDFs with just a few clicks.
+- [PDFHANA](https://pdfhana.com) offers free PDF and image tools that run in your browser with no sign-up. Merge, split, compress, and convert PDFs.
 - [Scribus](https://sourceforge.net/projects/scribus/) can be used to create professional-looking documents like books, newsletters, and brochures.
 
 ### 🎨 Graphics [^](#table)
