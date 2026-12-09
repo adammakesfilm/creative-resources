@@ -148,6 +148,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [Open Toonz](https://opentoonz.github.io/e/) is an open-source animation software developed in part by Studio Ghibli for use in their projects. 
 - [Pencil2D](https://www.pencil2d.org/) is an easy, intuitive tool to make 2D hand-drawn animations.
 - [Material Maker](https://www.materialmaker.org/) is a procedural material authoring tool based on the Godot Engine.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) is a free CC0 1.0 library of 8,500+ downloadable GLB 3D models across 38 categories (no attribution or signup required), alongside Mint Modeler for text/image-to-3D GLB generation.
 
 ### 🪀Misc [^](#table)
 - [FontJoy](https://fontjoy.com/) helps you mix and match different fonts to find the perfect font pairing for you.
