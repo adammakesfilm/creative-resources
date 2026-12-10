@@ -103,6 +103,8 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [Online Tone Generator](https://theaudiostuff.com/tools/signal-generator/) generates test tones (such as a 1 kHz reference tone), white and pink noise and frequency sweeps in the browser, and can export them as WAV files for checking levels, speakers and headphones.
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) is a free browser-local Web Audio and WebCodecs audio visualizer with 15 modes (spectrum, radial, Spotify Canvas, lyric video, sound wave art) that exports 1080p MP4, WebM, transparent PNG-in-MOV, and vector SVG with zero uploads.
 
+- [AI Song Checker](https://aisongchecker.me/) is a free browser-local AI music detector (22 kHz FFT spectral forensics, neural scoring, and C2PA metadata check) for screening Suno, Udio, YouTube, and local audio files before distribution, paired with an open-source CLI on [GitHub](https://github.com/northbeam-dev/ai-song-checker-cli).
+
 ### ✂ Video Editing[^](#table)
 -   [Shotcut](https://shotcut.org/) is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS, and Windows.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) is an all-in-one combination software for video editing, color correction, and motion graphics. Its color correction tools are industry standard.  
