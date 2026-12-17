@@ -102,6 +102,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [Waveform](https://www.tracktion.com/products/waveform-free) is the world’s best, fully featured, completely unlimited free DAW for all music creators.
 - [Online Tone Generator](https://theaudiostuff.com/tools/signal-generator/) generates test tones (such as a 1 kHz reference tone), white and pink noise and frequency sweeps in the browser, and can export them as WAV files for checking levels, speakers and headphones.
 - [Audio Visualizer Online](https://audiovisualizeronline.com/) is a free browser-local Web Audio and WebCodecs audio visualizer with 15 modes (spectrum, radial, Spotify Canvas, lyric video, sound wave art) that exports 1080p MP4, WebM, transparent PNG-in-MOV, and vector SVG with zero uploads.
+- [Free Video to MP3 Converter](https://free-video-to-mp3.web-free.site/) extracts the audio track from a video file (MP4, MOV, WebM, MKV, AVI and others) and saves it as MP3, with CBR, VBR or ABR encoding and a choice of bitrate. It runs FFmpeg in the browser, so nothing is uploaded.
 
 ### ✂ Video Editing[^](#table)
 -   [Shotcut](https://shotcut.org/) is a free and open-source, cross-platform video, audio, and image editing program for FreeBSD, Linux, macOS, and Windows.
