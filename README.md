@@ -90,6 +90,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [Sumo Paint](https://paint.sumo.app/) is a free painting and drawing web application similar to Adobe Photoshop. 
 - [MyPaint](https://mypaint.app/) is a free and open-source painting program that works well with graphics tablets.
 - [Rasterbator](https://rasterbator.app/) is a free browser-based halftone poster and tiled PDF maker. Turn any photo into a multi-page wall poster and export a print-ready A4 or US Letter PDF directly in your browser with no account or usage limits.
+- [Free Bubble Letters](https://freebubbleletters.org/) is a free browser-based printable bubble letter and banner PDF maker with 3 bubble fonts and outline or color export, no account required.
 
 ### 🎧 Audio[^](#table)
 - [AudioSmith](https://actnow.dev/audiosmith) is a free and open-source (AGPL-3.0) local-first macOS studio for text-to-speech, voice design, voice cloning, multi-speaker audiobooks, video dubbing, and transcription on Apple Silicon.
