@@ -314,6 +314,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [Colordot](https://color.hailpixel.com/)
 - [Eva Design System](https://colors.eva.design/)
 - [POLINE](https://meodai.github.io/poline/) is an enigmatic color palette generator, that harnesses the mystical witchcraft of polar coordinates.
+- [Z-AX Color Palette Generator](https://z-ax.com/hexcolor/color-palette-generator/) builds a 5 color palette from one HEX (analogous, triadic, complementary, monochrome), lock swatches, export CSS, Tailwind, JSON or SVG
 
 ---
 
