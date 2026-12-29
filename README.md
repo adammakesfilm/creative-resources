@@ -77,6 +77,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 ### 📝 Documents [^](#table)
 - [I❤PDF](https://www.ilovepdf.com/) gives a variety of PDF tools all in one place. All are 100% FREE and easy to use! Merge, split, compress, convert, rotate, unlock, and watermark PDFs with just a few clicks.
 - [Scribus](https://sourceforge.net/projects/scribus/) can be used to create professional-looking documents like books, newsletters, and brochures.
+- [PNGtoPPT](https://pngtoppt.com/) converts PNG and other images to editable PowerPoint (PPTX) slides online.
 
 ### 🎨 Graphics [^](#table)
 - [Canva](https://www.canva.com/) is a free-to-use online graphic design tool. Use it to create social media posts, presentations, posters, videos, logos and more.
@@ -119,6 +120,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - [Darktable](https://www.darktable.org/) is an open-source photography workflow application and raw developer. A virtual light table and darkroom for photographers.
 - [Digikam](https://www.digikam.org/) provides a comprehensive set of tools for importing, managing, editing, and sharing photos and raw files.
 - [BulkPicTools](https://bulkpictools.com) is a free browser-based tool for batch processing images. Compress, resize, crop, convert, and watermark 1,000+ photos at once — all locally in your browser with no account or upload required.
+- [ImageGauge](https://imagegauge.com/) checks image dimensions, DPI/PPI and print size online.
 - [OmniGIF](https://www.omnigif.com/) is a free browser-based tool for GIFS. Compress, resize, crop, convert, and watermark GIF — all locally in your browser with no account or upload required.
 - [Pic2Vector](https://pic2vector.com/) is a free browser tool that turns PNG, JPG and WebP into layered SVG. Tracing runs on your device with WebAssembly (open-source vtracer); nothing is uploaded and export has no watermark.
 
@@ -151,6 +153,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 
 ### 🪀Misc [^](#table)
 - [FontJoy](https://fontjoy.com/) helps you mix and match different fonts to find the perfect font pairing for you.
+- [NickMint](https://nickmint.com/) generates gaming nicknames and usernames online.
 - [Handbrake](https://handbrake.fr/) is an open-source tool for converting video from nearly any format to a selection of modern, widely supported codecs.
 - [Convert to it!](https://p2r3.github.io/convert/) is a truly universal on-device file converter.
   
@@ -227,6 +230,7 @@ Find fantastic free creative resources here! This list is perfect for filmmakers
 - The [Texture King](https://www.textureking.com/)
 - [Transparent Textures](https://www.transparenttextures.com/)
 - [Patternico](https://patternico.com/) is a free seamless pattern maker.
+- [CrochetGridLab](https://crochetgridlab.com/) creates crochet pixel-grid charts and patterns online.
 
 ### 🔎Icons [^](#table)
 - [Freebiesbug PSD Icons](https://freebiesbug.com/psd-freebies/icons/)
